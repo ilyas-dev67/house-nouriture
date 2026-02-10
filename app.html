@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Excellence - Carte des Douceurs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #0a0a0a;
+            --cream: #f4f1ea;
+        }
+        body {
+            margin: 0; padding: 0;
+            background-color: var(--dark);
+            color: var(--cream);
+            font-family: 'Montserrat', sans-serif;
+        }
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--gold);
+            background: linear-gradient(to bottom, #1a1a1a, #0a0a0a);
+        }
+        h1 { 
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem; 
+            letter-spacing: 10px; 
+            color: var(--gold);
+            margin: 0;
+        }
+        .container { max-width: 800px; margin: auto; padding: 40px 20px; }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-grid { grid-template-columns: 1fr; }
+        }
+
+        .dish-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            padding: 15px;
+            border-radius: 4px;
+            transition: all 0.4s ease;
+        }
+        .dish-card:hover { border-color: var(--gold); background: rgba(197, 160, 89, 0.05); }
+        
+        .dish-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 2px;
+            margin-bottom: 15px;
+        }
+
+        .dish-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--gold);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .dish-desc {
+            font-size: 0.85rem;
+            line-height: 1.5;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .price {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: var(--gold);
+        }
+
+        .qr-footer {
+            text-align: center;
+            margin-top: 80px;
+            padding: 40px;
+            border-top: 1px solid rgba(197, 160, 89, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p style="letter-spacing: 5px; font-size: 0.7rem; margin-bottom: 10px;">MAISON DE HAUTE PÂTISSERIE</p>
+        <h1>L'EXCELLENCE</h1>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center; font-family: 'Playfair Display'; font-weight: 300; margin-bottom: 40px;">Collection Ephémère</h2>
+
+        <div class="menu-grid">
+            
+            <div class="dish-card">
+                <img src="https://gourmandiseassia.fr/wp-content/uploads/2019/05/PicsArt_06-23-11.54.32-1-810x811.jpg" class="dish-img" alt="Zlabia Fine">
+                <span class="dish-name">Dentelle de Zlabia</span>
+                <p class="dish-desc">Spirales de miel ambré, friture légère à la fleur d'oranger et éclats de pistaches de Sicile.</p>
+                <span class="price">16 €</span>
+            </div>
+
+            <div class="dish-card">
+                <img src="https://gateauetcuisinerachida.com/wp-content/uploads/2025/03/zlabia-el-banane-inratable.jpg" class="dish-img" alt="Zlabia Banane">
+                <span class="dish-name">Zlabia el Banane</span>
+                <p class="dish-desc">Cœur fondant et écorce rainurée croustillante, délicatement infusée à la cannelle de Ceylan et sirop de datte.</p>
+                <span class="price">14 €</span>
+            </div>
+
+        </div>
+
+        <div class="qr-footer">
+            <p style="margin-bottom: 20px; font-size: 0.9rem;">Scanner pour emporter notre carte</p>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://votre-site-final.com" alt="QR Code" style="border: 10px solid white; border-radius: 8px;">
+            <p style="margin-top: 20px; font-size: 0.7rem; opacity: 0.5;">L'abus de douceurs est un plaisir. À consommer avec passion.</p>
+        </div>
+    </div>
+
+</body>
+</html>
